@@ -1,0 +1,82 @@
+======================================================================
+               SALES DATA SUMMARY REPORT
+======================================================================
+
+Generated on: 2026-07-01 10:32:08
+======================================================================
+
+DATASET SHAPE
+----------------------------------------------------------------------
+Total Rows: 100
+Total Columns: 9
+
+MISSING VALUES
+----------------------------------------------------------------------
+Before Cleaning:
+  - Customer: 2
+  - Quantity: 1
+  - Price: 1
+  - Region: 2
+Total: 6
+
+After Cleaning:
+Total: 6
+
+DATA QUALITY
+----------------------------------------------------------------------
+Duplicate Rows Removed: 0
+Original Rows: 100
+Final Rows: 100
+
+SUMMARY STATISTICS
+----------------------------------------------------------------------
+Total Sales: $17,778.50
+Total Quantity Sold: 274 units
+Average Sales: $177.78
+Highest Sale: $1,200.00
+Lowest Sale: $18.00
+
+KEY INSIGHTS
+----------------------------------------------------------------------
+Total Unique Products: 99
+Total Unique Customers: 97
+
+TOP 10 PRODUCTS BY SALES
+----------------------------------------------------------------------
+ 1. Conference Table               $  1,200.00
+ 2. Laptop                         $  1,200.00
+ 3. Credenza                       $    890.00
+ 4. Office Chair                   $    760.00
+ 5. Standing Desk                  $    750.00
+ 6. Meeting Chair                  $    720.00
+ 7. L-Shaped Desk                  $    680.00
+ 8. Task Chair                     $    580.00
+ 9. 4K Monitor                     $    550.00
+10. Desk                           $    520.00
+
+SALES BY REGION
+----------------------------------------------------------------------
+North           $    6,247.00  ( 35.1%)
+West            $    4,407.00  ( 24.8%)
+East            $    4,025.50  ( 22.6%)
+South           $    3,004.00  ( 16.9%)
+
+SALES BY CATEGORY
+----------------------------------------------------------------------
+Furniture       $   10,738.00  ( 60.4%)
+Electronics     $    5,697.00  ( 32.0%)
+Stationery      $    1,343.50  (  7.6%)
+
+RECOMMENDATIONS
+----------------------------------------------------------------------
+1. Focus on North region as it generates the highest sales.
+2. Increase inventory for Furniture products as they are top sellers.
+3. Implement data quality checks to reduce missing values and duplicates.
+4. Consider targeted marketing campaigns in lower-performing regions.
+5. Analyze customer purchase patterns for personalized recommendations.
+6. Monitor monthly trends to optimize inventory management.
+7. Investigate reasons for low-performing products and categories.
+
+======================================================================
+                         END OF REPORT
+======================================================================
